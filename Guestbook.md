@@ -17,3 +17,7 @@ Format: _event name, organizer, location, date_
   * ESN EPFL, Lausanne, 18.10.2018
 * **St. Patrick's Sitsit**
   * ESN EPFL & UNIL, Lausanne, 21.3.2019
+
+### Upcoming:
+* **Welcome Week Sitsit**
+  * ESN EPFL & UNIL, Lausanne, 10.9.2019
