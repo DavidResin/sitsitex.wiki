@@ -2,24 +2,24 @@
 Format: _event name, organizer, location, date_
 
 * **Heaven & Hell Sitsit**
-  * KvTMK, Aalto University, 24.3.2017
+  * KvTMK, Aalto University, 24.03.2017
 * **Back to the 80's Sitsit**
-  * ESN Uni Helsinki, University of Helsinki, 5.4.2017
+  * ESN Uni Helsinki, University of Helsinki, 05.04.2017
 * **Farewell Sitsit**
-  * Kemistikilta, Aalto University, 26.5.2017
+  * Kemistikilta, Aalto University, 26.05.2017
 * **Swiss Sitsit**
   * ESN EPFL, Lausanne, 23.11.2017
 * **Retro Vibes Sitsit**
-  * ESN EPFL, Lausanne, 23.5.2018
+  * ESN EPFL, Lausanne, 23.05.2018
 * **Mystery Dinner**
-  * Private, Lausanne, 21.9.2018
+  * Private, Lausanne, 21.09.2018
 * **The Great Sitsit**
   * ESN EPFL, Lausanne, 18.10.2018
 * **St. Patrick's Sitsit**
-  * ESN EPFL & UNIL, Lausanne, 21.3.2019
+  * ESN EPFL & UNIL, Lausanne, 21.03.2019
 * **Reunion Sitsit**
   * Private, Darmstadt, 05.08.2019
 
 ### Upcoming:
 * **Welcome Week Sitsit**
-  * ESN EPFL & UNIL, Lausanne, 10.9.2019
+  * ESN EPFL & UNIL, Lausanne, 10.09.2019
