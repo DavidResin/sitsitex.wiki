@@ -19,7 +19,5 @@ Format: _event name, organizer, location, date_
   * ESN EPFL & UNIL, Lausanne, 21.03.2019
 * **Reunion Sitsit**
   * Private, Darmstadt, 05.08.2019
-
-### Upcoming:
 * **Welcome Week Sitsit**
   * ESN EPFL & UNIL, Lausanne, 10.09.2019
