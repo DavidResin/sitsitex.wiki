@@ -25,5 +25,5 @@ Format: _event name, organizer, location, date_
   * Private, Lausanne (CH), 31.12.2019
 * **Masquerade Sitsit**
   * ESN EPFL & UNIL, Lausanne (CH), 11.12.2020
-* **VappuSitsit / ValborgsGask**
+* **VappuSitsit / ValborgsGasken**
   * Private, Lausanne (CH), 30.04.2021
