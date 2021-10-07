@@ -19,6 +19,8 @@ Format: _event name, organizer, location, date_
   * ESN EPFL & UNIL, Lausanne (CH), 21.03.2019
 * **Reunion Sitsit**
   * Private, Darmstadt (DE), 05.08.2019
+* **Welcome Week Sitsit**
+  * ESN EPFL & UNIL, Lausanne (CH), 10.09.2019
 * **Hippie Sitsit**
   * ESN EPFL & UNIL, Lausanne (CH), 21.11.2019
 * **Sitsit 2020**
@@ -27,3 +29,7 @@ Format: _event name, organizer, location, date_
   * ESN EPFL & UNIL, Lausanne (CH), 11.12.2020
 * **VappuSitsit / ValborgsGasken**
   * Private, Lausanne (CH), 30.04.2021
+* **La Sitsite**
+  * Private, Lausanne (CH), 07.08.2021
+* **Welcome Week Sitsit**
+  * ESN EPFL & UNIL, Lausanne (CH), 14.09.2021
