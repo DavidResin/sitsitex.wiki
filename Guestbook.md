@@ -30,7 +30,7 @@ Format: _event name, organizer, location, date_
 * **VappuSitsit / ValborgsGasken**
   * Private, Lausanne (CH), 30.04.2021
 * **La Sitsite**
-  * Private, Epalinges (CH), 07.08.2021
+  * Private, Lausanne (CH), 07.08.2021
 * **Welcome Week Sitsit**
   * ESN EPFL & UNIL, Lausanne (CH), 14.09.2021
 * *[UPCOMING]* **Sitsit Airlines**
