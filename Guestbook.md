@@ -33,3 +33,9 @@ Format: _event name, organizer, location, date_
   * Private, Lausanne (CH), 07.08.2021
 * **Welcome Week Sitsit**
   * ESN EPFL & UNIL, Lausanne (CH), 14.09.2021
+* *[UPCOMING]* **Sitsit Airlines**
+  * ESN EPFL & UNIL, Lausanne (CH), 25.11.2021
+* *[UPCOMING]* **New Year's Eve Sitsit**
+  * Private, Lausanne (CH), 31.12.2021
+* *[UPCOMING]* **Welcome Week Sitsit**
+  * ESN EPFL & UNIL, Lausanne (CH), 16.02.2022
