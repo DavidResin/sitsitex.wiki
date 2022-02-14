@@ -16,28 +16,28 @@ Format: _event name, organizer, location, date_
 * **The Great Sitsit**
   * ESN EPFL, Lausanne (CH), 18.10.2018
 * **St. Patrick's Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 21.03.2019
+  * ESN EPFL & ESN Unil, Lausanne (CH), 21.03.2019
 * **Reunion Sitsit**
   * Private, Darmstadt (DE), 05.08.2019
 * **Welcome Week Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 10.09.2019
+  * ESN EPFL & ESN Unil, Lausanne (CH), 10.09.2019
 * **Hippie Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 21.11.2019
+  * ESN EPFL & ESN Unil, Lausanne (CH), 21.11.2019
 * **Sitsit 2020**
   * Private, Lausanne (CH), 31.12.2019
 * **Masquerade Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 11.02.2020
+  * ESN EPFL & ESN Unil, Lausanne (CH), 11.02.2020
 * **VappuSitsit / ValborgsGasken**
   * Private, Lausanne (CH), 30.04.2021
 * **La Sitsite**
   * Private, Lausanne (CH), 07.08.2021
 * **Welcome Week Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 14.09.2021
+  * ESN EPFL & ESN Unil, Lausanne (CH), 14.09.2021
 * **Sitsit Airlines**
-  * ESN EPFL & UNIL, Lausanne (CH), 25.11.2021
+  * ESN EPFL & ESN Unil, Lausanne (CH), 25.11.2021
 * **Poker Night at the Purgatory**
   * Private, Lausanne (CH), 31.12.2021
 
 Upcoming:
 * **Welcome Week Sitsit**
-  * ESN EPFL & UNIL, Lausanne (CH), 16.02.2022
+  * ESN EPFL & ESN Unil, Lausanne (CH), 16.02.2022
