@@ -1,5 +1,4 @@
-**Here is a list of the events where SitsiTeX was used. Feel free to add your own!**  
-Format: _event name, organizer, location, date_
+**Here is a list of the events where SitsiTeX was used. Feel free to add your own!**
 
 | Name                         | Organiser           | Location                    | Date       |
 |------------------------------|---------------------|-----------------------------|------------|
