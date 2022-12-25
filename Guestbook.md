@@ -37,7 +37,15 @@ Format: _event name, organizer, location, date_
   * ESN EPFL & ESN Unil, Lausanne (CH), 25.11.2021
 * **Poker Night at the Purgatory**
   * Private, Lausanne (CH), 31.12.2021
-
-Upcoming:
 * **Welcome Week Sitsit**
   * ESN EPFL & ESN Unil, Lausanne (CH), 16.02.2022
+* **PaludSitsit**
+  * Private, Lausanne (CH), 30.04.2022
+* **Welcome Week Sitsit**
+  * ESN EPFL & ESN Unil, Lausanne (CH), 13.09.2022
+* **NA 1 Sitsit**
+  * Private, Lausanne (CH), 26.11.2022
+
+Upcoming:
+* **2023 @ Palud 23**
+  * Private, Lausanne (CH), 31.12.2022
