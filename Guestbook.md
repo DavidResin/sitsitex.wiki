@@ -3,20 +3,20 @@
 | Name                         | Organiser           | Location                    | People       | Date         |
 |------------------------------|---------------------|-----------------------------|-------------:|-------------:|
 | Heaven & Hell Sitsit         | KvTMK               | Aalto University (FI)       | 80           | 24 Mar 2017  |
-| Back to the 80's Sitsit      | ESN Uni Helsinki    | University of Helsinki (FI) | 100          | 05 Apr 2017  |
+| Back to the 80's Sitsit      | ESN Uni Helsinki    | University of Helsinki (FI) | 100          |  5 Apr 2017  |
 | Farewell Sitsit              | Kemistikilta        | Aalto University (FI)       | 80           | 26 May 2017  |
 | Swiss Sitsit                 | ESN EPFL            | Lausanne (CH)               | 80           | 23 Nov 2017  |
 | Retro Vibes Sitsit           | ESN EPFL            | Lausanne (CH)               | 60           | 23 May 2018  |
 | Mystery Dinner               | Private             | Lausanne (CH)               | 24           | 21 Sep 2018  |
 | The Great Sitsit             | ESN EPFL            | Lausanne (CH)               | 100          | 18 Oct 2018  |
 | St. Patrick's Sitsit         | ESN EPFL & ESN Unil | Lausanne (CH)               | 100          | 21 Mar 2019  |
-| Reunion Sitsit               | Private             | Darmstadt (DE)              | 40           | 05 Aug 2019  |
 | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Lausanne (CH)               | 160          | 10 Sep 2019  |
 | Hippie Sitsit                | ESN EPFL & ESN Unil | Lausanne (CH)               | 80           | 21 Nov 2019  |
+| Reunion Sitsit               | Private             | Darmstadt (DE)              | 40           |  5 Dec 2019  |
 | Sitsit 2020                  | Private             | Lausanne (CH)               | 24           | 31 Dec 2019  |
 | Masquerade Sitsit            | ESN EPFL & ESN Unil | Lausanne (CH)               | 100          | 11 Feb 2020  |
 | VappuSitsit / ValborgsGasken | Private             | Lausanne (CH)               | 10           | 30 Apr 2021  |
-| La Sitsite                   | Private             | Lausanne (CH)               | 40           | 07 Aug 2021  |
+| La Sitsite                   | Private             | Lausanne (CH)               | 40           |  7 Aug 2021  |
 | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Lausanne (CH)               | 100          | 14 Sep 2021  |
 | Sitsit Airlines              | ESN EPFL & ESN Unil | Lausanne (CH)               | 100          | 25 Nov 2021  |
 | Poker Night at the Purgatory | Private             | Lausanne (CH)               | 30           | 31 Dec 2021  |
