@@ -26,3 +26,4 @@
 | NA 1 Sitsit                  | Private             | Lausanne (CH)                   | 24           | 26 Nov 2022 |
 | 2023 @ Palud 23              | Private             | Lausanne (CH)                   | 50           | 31 Dec 2022 |
 | HW Sitzerei                  | ESN FHNW            | FHNW Campus Brugg/Windisch (CH) | 16           | 24 Mar 2023 |
+| Hogwarts Sitsit              | Private             | Lausanne (CH)                   | 36           | 26 Aug 2023 |
