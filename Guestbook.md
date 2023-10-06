@@ -27,3 +27,4 @@
 | 2023 @ Palud 23              | Private             | Lausanne (CH)                   | 50           | 31 Dec 2022 |
 | HW Sitzerei                  | ESN FHNW            | FHNW Campus Brugg/Windisch (CH) | 16           | 24 Mar 2023 |
 | Hogwarts Sitsit              | Private             | Lausanne (CH)                   | 36           | 26 Aug 2023 |
+| Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 80           | 13 Sep 2023 |
