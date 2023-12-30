@@ -20,7 +20,7 @@
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 100          | 14 Sep 2021 |
 |    | Sitsit Airlines              | ESN EPFL & ESN Unil | Ecublens (CH)                   | 100          | 25 Nov 2021 |
 |    | Poker Night at the Purgatory | Private             | Lausanne (CH)                   | 30           | 31 Dec 2021 |
-|    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 200          | 16 Feb 2022 |
+|    | Valentine's Day Sitsit       | ESN EPFL & ESN Unil | Ecublens (CH)                   | 200          | 16 Feb 2022 |
 | 20 | PaludSitsit                  | Private             | Lausanne (CH)                   | 24           | 30 Apr 2022 |
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 100          | 13 Sep 2022 |
 |    | NA 1 Sitsit                  | Private             | Lausanne (CH)                   | 24           | 26 Nov 2022 |
