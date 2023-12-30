@@ -2,7 +2,7 @@
 
 |  # | Name                         | Organiser           | Location                        | People       | Date        |
 |---:|------------------------------|---------------------|---------------------------------|-------------:|------------:|
-|    | Heaven & Hell Sitsit         | KvTMK               | Aalto University, Helsinki (FI) | 80           | 24 Mar 2017 |
+|    | Heaven & Hell Sitsit         | AYY KvTMK           | Aalto University, Helsinki (FI) | 80           | 24 Mar 2017 |
 |    | Back to the 80's Sitsit      | ESN Uni Helsinki    | University of Helsinki (FI)     | 100          |  5 Apr 2017 |
 |    | Farewell Sitsit              | Kemistikilta        | Aalto University, Helsinki (FI) | 80           | 26 May 2017 |
 |    | Sitsit                       | ESN EPFL            | EPFL, Lausanne (CH)             | 80           | 23 Nov 2017 |
