@@ -28,4 +28,5 @@
 |    | HW Sitzerei                  | ESN FHNW            | FHNW Campus Brugg/Windisch (CH) | 16           | 24 Mar 2023 |
 | 25 | Hogwarts Sitsit              | Private             | Lausanne (CH)                   | 36           | 26 Aug 2023 |
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 80           | 13 Sep 2023 |
-| 27 | Sitsit 2024                  | Private             | Lausanne (CH)                   | 25           | 31 Dec 2023 |
+|    | Sitsit 2024                  | Private             | Lausanne (CH)                   | 25           | 31 Dec 2023 |
+| 28 | Sitsit Losar 2151            | EESTEC LC Zürich    | Zürich (CH)                     | 30           | 11 Feb 2024 |
