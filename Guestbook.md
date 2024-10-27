@@ -30,4 +30,5 @@
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Ecublens (CH)                   | 80        | 13 Sep 2023 |
 |    | Sitsit 2024                  | Private             | Lausanne (CH)                   | 25        | 31 Dec 2023 |
 |    | Sitsit Losar 2151            | EESTEC LC Zürich    | Zürich (CH)                     | 30        | 11 Feb 2024 |
-| 29 | Anapic-o-rama Sittning       | Private             | Zürich (CH)                     | 10        | 24 Feb 2024 |
+|    | Anapic-o-rama Sittning       | Private             | Zürich (CH)                     | 10        | 24 Feb 2024 |
+| 30 | La Dernière Sitsit           | Private             | Lausanne (CH)                   | 30        | 10 Aug 2024 |
