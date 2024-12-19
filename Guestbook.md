@@ -6,9 +6,9 @@
 |    | Back to the 80's Sitsit      | ESN Uni Helsinki    | University of Helsinki (FI)     | 100       |  5 Apr 2017 |
 |    | Farewell Sitsit              | Kemistikilta        | Aalto University, Helsinki (FI) | 80        | 26 May 2017 |
 |    | Sitsit                       | ESN EPFL            | EPFL, Lausanne (CH)             | 80        | 23 Nov 2017 |
-|  5 | Retro Vibes Sitsit           | ESN EPFL            | Ecublens (CH)                   | 60        | 23 May 2018 |
+|  5 | Retro Vibes Sitsit           | ESN EPFL            | Lausanne (CH)                   | 60        | 23 May 2018 |
 |    | Mystery Dinner               | Private             | Ecublens (CH)                   | 24        | 21 Sep 2018 |
-|    | The Great Sitsit             | ESN EPFL            | Ecublens (CH)                   | 100       | 18 Oct 2018 |
+|    | The Great Sitsit             | ESN EPFL            | Lausanne (CH)                   | 100       | 18 Oct 2018 |
 |    | St. Patrick's Sitsit         | ESN EPFL & ESN Unil | Ecublens (CH)                   | 100       | 21 Mar 2019 |
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Lausanne (CH)                   | 160       | 10 Sep 2019 |
 | 10 | Hippie Sitsit                | ESN EPFL & ESN Unil | Lausanne (CH)                   | 80        | 21 Nov 2019 |
