@@ -12,7 +12,7 @@
 |    | St. Patrick's Sitsit         | ESN EPFL & ESN Unil | Ecublens (CH)                   | 100       | 21 Mar 2019 |
 |    | Welcome Week Sitsit          | ESN EPFL & ESN Unil | Lausanne (CH)                   | 160       | 10 Sep 2019 |
 | 10 | Hippie Sitsit                | ESN EPFL & ESN Unil | Lausanne (CH)                   | 80        | 21 Nov 2019 |
-|    | Reunion Sitsit               | Private             | TU Darmstadt (DE)               | 40        |  5 Dec 2019 |
+|    | Christmas Sitsit             | ESN Darmstadt       | TU Darmstadt (DE)               | 40        |  7 Dec 2019 |
 |    | Sitsit 2020                  | Private             | Epalinges (CH)                  | 24        | 31 Dec 2019 |
 |    | Masquerade Sitsit            | ESN EPFL & ESN Unil | Lausanne (CH)                   | 100       | 11 Feb 2020 |
 |    | VappuSitsit / ValborgsGasken | Private             | Lausanne (CH)                   | 10        | 30 Apr 2021 |
