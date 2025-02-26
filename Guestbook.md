@@ -35,3 +35,4 @@
 |    | Sitsit Losar 2151             | EESTEC LC Zürich    | Zürich (CH)                     | 30        | 11 Feb 2024 |
 |    | Anapic-o-rama Sittning        | Private             | Zürich (CH)                     | 10        | 24 Feb 2024 |
 |    | La Dernière Sitsit            | Private             | Lausanne (CH)                   | 30        | 10 Aug 2024 |
+|    | MétroSitsit                   | Private             | Lausanne (CH)                   | 40        | 22 Feb 2024 |
